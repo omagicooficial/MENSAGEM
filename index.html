@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logo Vetorizada</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0e0e0e;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+        }
+
+        .logo-container {
+            width: 90%;
+            max-width: 350px;
+            margin-bottom: 20px;
+        }
+
+        .logo-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .button {
+            display: inline-block;
+            background: #00c853;
+            padding: 14px 24px;
+            border-radius: 10px;
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #00e676;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Sua Logo Vetorizada</h1>
+
+    <!-- Troque o "logo.png" pelo nome do arquivo que você colocou na pasta -->
+    <div class="logo-container">
+        <img src="logo.png" alt="Logo Vetorizada" />
+    </div>
+
+    <!-- Botão para baixar -->
+    <a class="button" href="logo.png" download>Baixar Logo</a>
+
+</body>
+</html>
